@@ -1,1 +1,1 @@
-Welcome to the joal wiki!
+Use the right pane to get to the desired section.
