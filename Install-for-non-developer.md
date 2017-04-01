@@ -1,3 +1,6 @@
+# Install Java 8
+Head to [Java 8 download page][java-download] and download the right version for your environment (windows / mac or unix)
+
 # Download the config folder
 
 Go to your home folder :<br>
@@ -31,7 +34,7 @@ java -jar <PATH-TO-JOAL-CONF>/jack-of-all-trades.X.X.X.jar <PATH-TO-JOAL-CONF>
 The executable should now start seeding, and you'll see something like this:<br>
 ![Seeding example][img-seed]
 
-
+[java-download]: http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
 [project-page]: https://github.com/anthonyraymond/joal
 [release-page]: https://github.com/anthonyraymond/joal/releases
 
