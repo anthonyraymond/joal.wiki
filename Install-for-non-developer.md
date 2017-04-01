@@ -1,5 +1,5 @@
 # Install Java 8
-Head to [Java 8 download page][java-download] and download the right version for your environment (windows / mac or unix)
+Head to [Java 8 download page][java-download] and download the right version for your environment (windows / mac or unix).
 
 # Download the config folder
 
