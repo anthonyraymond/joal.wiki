@@ -7,7 +7,7 @@ Go to your home folder :<br>
 Create a new folder named `joal-conf` then head to [project page][project-page] and download the project (see image below).<br>
 ![Download button][img-download]
 
-When downloaded, open *master.zip* and extract **the content of** `joal-master\resources` folder to your `joal-conf`.
+When downloaded, open *master.zip* and extract **the content of** `joal-master/resources` folder to your `joal-conf`.
 
 
 
