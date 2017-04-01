@@ -19,7 +19,7 @@ Open a terminal and type the following:
 ```sh
 java -jar <PATH-TO-JOAL-CONF>/jack-of-all-trades.X.X.X.jar <PATH-TO-JOAL-CONF>
 ```
- - Replace `<PATH-TO-JOAL-CONF>` by the **full path* to joal-conf folder.
+ - Replace `<PATH-TO-JOAL-CONF>` by the **full path** to joal-conf folder.
  - Replace `X.X.X` by your joal version.
 
 The executable should now start seeding, and you'll see something like this:<br>
