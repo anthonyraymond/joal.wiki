@@ -15,6 +15,11 @@ When downloaded, open *master.zip* and extract **the content of** `joal-master/r
 Head to the [release page][release-page] and download the latest `jack-of-all-trades-X.X.X.jar`, then put that file in your `joal-conf` folder.
 
 # How to use
+
+### Add some torrent to seed
+To start seeding, you need to add some of your private tracker `.torrent` files to `joal-conf/torrents`. Each time a torrent reach 0 peers, it is automatically moved from `joal-conf/torrents/` to `joal-conf/torrents/archived` folder. So, you'll have to add some new torrents over time to keep seeding.
+
+### Launch
 Open a terminal and type the following:
 ```sh
 java -jar <PATH-TO-JOAL-CONF>/jack-of-all-trades.X.X.X.jar <PATH-TO-JOAL-CONF>
