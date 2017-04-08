@@ -4,8 +4,8 @@ Head to [Java 8 download page][java-download] and download the right version for
 # Download the config folder
 
 Go to your home folder :<br>
- - Windows : C:/Users/<your-name>
- - Unix    : /home/<your-name>
+ - Windows : C:/Users/< your name here >
+ - Unix    : /home/< your-name-here >
 
 Create a new folder named `joal-conf` then head to [project page][project-page] and download the project (see image below).<br>
 ![Download button][img-download]
