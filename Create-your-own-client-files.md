@@ -1,7 +1,7 @@
 Event if the soft works out of the box, you can add your own torrent clients.
-Your need to catch HTTP request sent by your Torrent client, (i personally use TCPCatcher as a proxy to sniff my network). 
+Your need to catch HTTP request sent by your Torrent client. I personally use TCPCatcher as a proxy to sniff my network, or Wireshark if there is no proxy option in the BitTorrent client. 
 
-So, let's catch a **start or stop HTTP announce** for vuze-leap client:
+So, let's catch a **start or stop** HTTP announce for vuze-leap client:
 ```
 GET /announce?info_hash=%04%03%fbG(%bdx%8f%bc%b6~%87%d6%fe%b2A%ef8%c7Z&peer_id=-LT1100--7VQ9*I9V!z9&port=6881&uploaded=0&downloaded=0&left=1593835520&corrupt=0&key=8C45B745&event=started&numwant=200&compact=1&no_peer_id=1&supportcrypto=1&redundant=0 HTTP/1.1
 Host: torrent.ubuntu.com:6969
@@ -10,7 +10,7 @@ Accept-Encoding: gzip
 Connection: close
 ```
 
-With such an HTTP request we can extract all needed data to create the .client file bellow.
+With such an HTTP request we can extract all needed data to create the .client file bellow. **Keep in mind that it is recommended to restart BitTorrent client and catch multiple announce to ensure that keys and peerID type are correct.**
 
 
 ```json
