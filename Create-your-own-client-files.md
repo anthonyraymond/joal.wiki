@@ -11,7 +11,7 @@ Connection: close
 ```
 
 With such an HTTP request we can extract all needed data to create the .client file bellow. **Keep in mind that it is recommended to restart BitTorrent client and catch multiple announce to ensure that keys and peerID type are correct.**
-
+Note that the `Host` header is automatically set, you don't need to add it to the list of client header.
 
 ```json
 {
@@ -67,6 +67,5 @@ With such an HTTP request we can extract all needed data to create the .client f
 - `{event}`      : Event to be send to the tracker (auto-generated)
 
 ##### Header variables:
-- `{host}`       : The remote host (auto-generated)
 - `{os}`         : The current os (auto-generated)
 - `{java}`       : The current running version of java (auto-generated)
