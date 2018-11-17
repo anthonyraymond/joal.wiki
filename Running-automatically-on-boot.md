@@ -1,4 +1,4 @@
-#Linux
+# Linux
 
 Create a systemd service:
 ```
@@ -22,8 +22,10 @@ RestartSec=10
 [Install]
 WantedBy=multi-user.target
 ```
-
+<br /><br />
 and in the `/opt/joal/StartingJoal.sh` file (which is used to start joal) :
-`/usr/bin/java -jar /opt/joal/jack-of-all-trades-2.X.X.jar --joal-conf="XXXXXXXXXX" --spring.main.web-environment=true --server.port=XXXX --joal.ui.path.prefix="XXXXXX" --joal.ui.secret-token="XXXXXXXXXX"`
+```
+/usr/bin/java -jar /opt/joal/jack-of-all-trades-2.X.X.jar --joal-conf="XXXXXXXXXX" --spring.main.web-environment=true --server.port=XXXX --joal.ui.path.prefix="XXXXXX" --joal.ui.secret-token="XXXXXXXXXX"
+```
 
 Don't forget to replace every X with proper values.
