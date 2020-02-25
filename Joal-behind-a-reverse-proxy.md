@@ -166,9 +166,9 @@ Before proceding with the actual docker-file, you need to prepare your joal conf
 This file contains the definition for two services<br>
 **traefik** (the reverse proxy) that expose and map two ports to the host 80 and 443 just like our entrypoints<br>
 **joal** with a lot of traefik annotation to provide traefik with enought information for routing:
-- `traefik.http.routers.joal-redir` annoatations intercept all trafic coming from entrypoint names "web" with an host equal to *joal.mydomain.duckdns.org* and pass it to the *redirect-to-https* (which is defined in the file provider). Since the trafic is redirected there is no need to add a service endpoint on this route.
+- `traefik.http.routers.joal-redir` annotations intercept all trafic coming from entrypoint named "web" with an host equal to *joal.mydomain.duckdns.org* and pass it to the *redirect-to-https* (which is defined in the file provider). Since the trafic is redirected there is no need to add a service endpoint on this route.
 - `traefik.http.services.joal-service` defines the joal service inside the container, here we just need to set the destination port (equal to joal arg `--server.port`)
-- `traefik.http.routers.joal-router` intercepts all the trafic coming from the entrypoint websecure (ensure tls config) and for host *joal.mydomain.duckdns.org*, pass it to through the middleware then send it to the service.
+- `traefik.http.routers.joal-router` intercepts all the trafic coming from the entrypoint named websecure (ensure tls config) and for host *joal.mydomain.duckdns.org*, pass it to through the middleware then send it to the service.
 - Since we defined a `tls.certresolver` pointing to the letsencrypt (the named we choosed in */home/myuser/data/traefik/traefik.yaml*) the certificate for this domain will be fetched automatically.
 
 
