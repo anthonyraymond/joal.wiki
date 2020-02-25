@@ -10,7 +10,7 @@ Before diving into this setup you need:
 - a DNS name (Note that the DNS provider MUST resolves subdomains as well, see below). If you don't have a DNS you can use [DuckDns](https://www.duckdns.org/), it works great and it's **free**
 - a internet router that supports *local loopback*
 
-> Your DNS must resolve subdomain, bythis sentence i mean that if your domains is `bar.example.com`, the address `foo.bar.example.com` should also resolve to your IP.
+> Your DNS must resolve subdomain, by this sentence i mean that if your domains is `bar.example.com`, the address `foo.bar.example.com` should also resolve to your IP.
 
 
 ## Config
