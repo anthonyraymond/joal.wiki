@@ -269,7 +269,6 @@ https:qbitorrent.example.duckdns.org
 If you want to, adding `sonarr`, `radarr`, `jackett` and flaresolver is a matter of second. Simply add those to yout docker-compose:
 
 ```
-
   sonarr:
     depends_on:
       - traefik
