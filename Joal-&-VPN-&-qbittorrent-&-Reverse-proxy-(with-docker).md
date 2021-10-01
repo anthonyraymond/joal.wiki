@@ -227,7 +227,7 @@ services:
     volumes:
       - /etc/localtime:/etc/localtime:ro
       - ${ROOT}/qbittorrent/config:/config:rw
-      - ${PLEX}/qbittorrent/downloads:/downloads:rw
+      - ${ROOT}/qbittorrent/downloads:/downloads:rw
       - ${ROOT}/joal/torrents:/completed-torrents-files:rw
     labels:
       - "traefik.enable=true"
@@ -282,9 +282,9 @@ If you want to, adding `sonarr`, `radarr`, `jackett` and `flaresolver` is a matt
       - TZ=${TZ}
     volumes:
       - /etc/localtime:/etc/localtime:ro
-      - ${ROOT}/sonarr/config:/config
-      - ${PLEX_ROOT}/plexlib/TV_Shows:/tv
-      - ${PLEX_ROOT}/downloads:/downloads
+      - ${ROOT}/sonarr/config:/config:rw
+      - /xxxxxxxxxxxxxxxxxxxxxxxxxxx/path/to/your/tv/show/folder:/tv
+      - ${ROOT}/qbittorrent/downloads:/downloads
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.sonarr-redir.rule=Host(`sonarr.${DOMAIN_NAME}`)"
@@ -310,9 +310,9 @@ If you want to, adding `sonarr`, `radarr`, `jackett` and `flaresolver` is a matt
       - TZ=${TZ}
     volumes:
       - /etc/localtime:/etc/localtime:ro
-      - ${ROOT}/radarr/config:/config
-      - ${PLEX_ROOT}/plexlib/Movies:/movies
-      - ${PLEX_ROOT}/downloads:/downloads
+      - ${ROOT}/radarr/config:/config:rw
+      - /xxxxxxxxxxxxxxxxxxxxxxxxxxx/path/to/your/movies/folder:/movies
+      - ${ROOT}/qbittorrent/downloads:/downloads
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.radarr-redir.rule=Host(`radarr.${DOMAIN_NAME}`)"
@@ -349,8 +349,7 @@ If you want to, adding `sonarr`, `radarr`, `jackett` and `flaresolver` is a matt
       - TZ=${TZ}
     volumes:
       - /etc/localtime:/etc/localtime:ro
-      - ${ROOT}/jackett/config:/config
-      - ${PLEX_ROOT}/downloads:/downloads
+      - ${ROOT}/jackett/config:/config:rw
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.jackett-redir.rule=Host(`jackett.${DOMAIN_NAME}`)"
