@@ -260,7 +260,7 @@ After obtaining the certificates you'll be able to reach your services at (assum
 
 ```
 https:traefik.example.duckdns.org (you'll be presented a basic login form, use the basic auth credential generated earlier)
-https:joal.example.duckdns.org
+https:joal.example.duckdns.org (connection settings within webui: serverAddress=joal.example.duckdns.org, serverPort=443, path prefix and secret token are the value you haved defined in the .env file)
 https:qbitorrent.example.duckdns.org
 ```
 
